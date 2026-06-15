@@ -1,0 +1,37 @@
+{
+  "name": "github-release-skill",
+  "version": "1.0.0",
+  "description": "AI agent skill — automated semantic versioning, git tagging, and GitHub release creation from conventional commits.",
+  "license": "MIT",
+  "author": "Bachrul Uluum",
+  "homepage": "https://github.com/uluumbch/github-release",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uluumbch/github-release.git"
+  },
+  "bugs": {
+    "url": "https://github.com/uluumbch/github-release/issues"
+  },
+  "keywords": [
+    "claude-code",
+    "skill",
+    "release",
+    "semver",
+    "github-release",
+    "conventional-commits",
+    "ai-agent"
+  ],
+  "bin": {
+    "github-release-skill": "./bin/install.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    ".claude-plugin/",
+    "README.md",
+    "LICENSE"
+  ]
+}

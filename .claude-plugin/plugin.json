@@ -1,0 +1,8 @@
+{
+  "name": "github-release",
+  "description": "Automated semantic versioning, git tagging, and GitHub release creation from conventional commits. Say 'create release' or '/release' to trigger.",
+  "author": {
+    "name": "Bachrul Uluum",
+    "url": "https://github.com/uluumbch"
+  }
+}
