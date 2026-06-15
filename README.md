@@ -10,6 +10,11 @@ Works with Claude Code, Cursor, Windsurf, Cline, Roo Code, Continue, GitHub Copi
 npx -y github:uluumbch/github-release
 ```
 
+or use skills npx command
+```bash
+npx skills add https://github.com/uluumbch/github-release --skill release
+```
+
 That's it. The installer auto-detects which AI agents you have installed and sets up the skill for each.
 
 ### Install for a specific agent only
